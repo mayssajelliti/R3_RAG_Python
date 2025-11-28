@@ -1,0 +1,3 @@
+[submodule "R3-RAG"]
+	path = R3-RAG
+	url = https://github.com/Yuan-Li-FNLP/R3-RAG.git
